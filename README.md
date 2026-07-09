@@ -8,6 +8,11 @@
 # Hi there, I'm Aryan 👋
 
 </div>
+<p align="center">
+  <img src="./coding.gif" width="100%" alt="Aryan Coding Banner">
+</p>
+
+<br>
 
 
 ## 🌐 Socials:
