@@ -7,11 +7,7 @@
 
 # Hi there, I'm Aryan 👋
 
-<div align="center">
-  <img src="./coding1.gif" alt="Aryan Coding Banner" width="700">
-</div>
 
-<br>
 
 
 ## 🌐 Socials:
