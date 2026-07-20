@@ -19,8 +19,8 @@
 ## 🧠 LeetCode
 
 <p align="center">
-  <a href="https://leetcode.com/u/Aryan_infinitelearner77/">
-    <img src="https://leetcard.jacoblin.cool/Aryan_infinitelearner77?theme=dark&font=Karma&ext=heatmap" />
+  <a href="https://leetcode.com/u/Aryan_Gladiator/">
+    <img src="https://leetcard.jacoblin.cool/Aryan_Gladiator?theme=dark&font=Karma&ext=heatmap" />
   </a>
 </p>
 
