@@ -12,27 +12,8 @@
 
 
 
-
-💻 Tech Stack</h2>
-
-<h3 align="left">Languages</h3>
-<p align="left">
-  <img src="https://icon-marquee.giann.dev/v1/marquee?i=c,cpp,python,js,ts" alt="Languages" />
-</p>
-
-<h3 align="left">Frameworks & Backend</h3>
-<p align="left">
-  <img src="https://icon-marquee.giann.dev/v1/marquee?i=nodejs,react,django,nginx" alt="Frameworks" />
-</p>
-
-<h3 align="left">Databases & Cloud</h3>
-<p align="left">
-  <img src="https://icon-marquee.giann.dev/v1/marquee?i=mysql,aws" alt="Databases and Cloud" />
-</p>
-
-<h3 align="left">Data Science & Tools</h3>
-<p align="left">
-  <img src="https://icon-marquee.giann.dev/v1/marquee?i=github,figma" alt="Tools" />
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif" width="100%" alt="Tech Animation" />
 </p>
 
 
