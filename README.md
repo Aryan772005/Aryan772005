@@ -19,60 +19,168 @@
 <h2 align="left">💻 Tech Stack</h2>
 
 <h3 align="left">Languages</h3>
-<p align="left">
-  <img src="https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-</p>
+<table>
+  <tr>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/c/00599C" width="48" height="48" alt="C" />
+      <br>C
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/cplusplus/00599C" width="48" height="48" alt="C++" />
+      <br>C++
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/python/3776AB" width="48" height="48" alt="Python" />
+      <br>Python
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="48" height="48" alt="JavaScript" />
+      <br>JavaScript
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/typescript/3178C6" width="48" height="48" alt="TypeScript" />
+      <br>TypeScript
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/dart/0175C2" width="48" height="48" alt="Dart" />
+      <br>Dart
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/html5/E34F26" width="48" height="48" alt="HTML5" />
+      <br>HTML5
+    </td>
+  </tr>
+</table>
 
 <h3 align="left">Frameworks & Backend</h3>
-<p align="left">
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
-</p>
+<table>
+  <tr>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/nodedotjs/339933" width="48" height="48" alt="Node.js" />
+      <br>Node.js
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/nestjs/E0234E" width="48" height="48" alt="NestJS" />
+      <br>NestJS
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/nextdotjs/white" width="48" height="48" alt="Next.js" />
+      <br>Next.js
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/react/61DAFB" width="48" height="48" alt="React Native" />
+      <br>React Native
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/django/white" width="48" height="48" alt="Django" />
+      <br>Django
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/nginx/009639" width="48" height="48" alt="Nginx" />
+      <br>Nginx
+    </td>
+  </tr>
+</table>
 
 <h3 align="left">Databases</h3>
-<p align="left">
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle" />
-</p>
+<table>
+  <tr>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/postgresql/4169E1" width="48" height="48" alt="PostgreSQL" />
+      <br>PostgreSQL
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/mongodb/47A248" width="48" height="48" alt="MongoDB" />
+      <br>MongoDB
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/mysql/4479A1" width="48" height="48" alt="MySQL" />
+      <br>MySQL
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/supabase/3ECF8E" width="48" height="48" alt="Supabase" />
+      <br>Supabase
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/firebase/FFCA28" width="48" height="48" alt="Firebase" />
+      <br>Firebase
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/oracle/F80000" width="48" height="48" alt="Oracle" />
+      <br>Oracle
+    </td>
+  </tr>
+</table>
 
 <h3 align="left">Cloud & DevOps</h3>
-<p align="left">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white" alt="Azure" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
-</p>
+<table>
+  <tr>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/amazonaws/FF9900" width="48" height="48" alt="AWS" />
+      <br>AWS
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/microsoftazure/0089D6" width="48" height="48" alt="Azure" />
+      <br>Azure
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/cloudflare/F38020" width="48" height="48" alt="Cloudflare" />
+      <br>Cloudflare
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/netlify/00C7B7" width="48" height="48" alt="Netlify" />
+      <br>Netlify
+    </td>
+  </tr>
+</table>
 
 <h3 align="left">Data Science & AI</h3>
-<p align="left">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white" alt="Anaconda" />
-</p>
+<table>
+  <tr>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/pandas/white" width="48" height="48" alt="Pandas" />
+      <br>Pandas
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/numpy/4DABCF" width="48" height="48" alt="NumPy" />
+      <br>NumPy
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/pytorch/EE4C2C" width="48" height="48" alt="PyTorch" />
+      <br>PyTorch
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/tensorflow/FF6F00" width="48" height="48" alt="TensorFlow" />
+      <br>TensorFlow
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/anaconda/44A833" width="48" height="48" alt="Anaconda" />
+      <br>Anaconda
+    </td>
+  </tr>
+</table>
 
 <h3 align="left">Design & Tools</h3>
-<p align="left">
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" alt="Canva" />
-  <img src="https://img.shields.io/badge/Adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white" alt="Adobe" />
-  <img src="https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white" alt="Dribbble" />
-</p>
+<table>
+  <tr>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/figma/F24E1E" width="48" height="48" alt="Figma" />
+      <br>Figma
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/canva/00C4CC" width="48" height="48" alt="Canva" />
+      <br>Canva
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/adobe/FF0000" width="48" height="48" alt="Adobe" />
+      <br>Adobe
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/dribbble/EA4C89" width="48" height="48" alt="Dribbble" />
+      <br>Dribbble
+    </td>
+  </tr>
+</table>
 
 
 # 📊 GitHub Stats:
