@@ -158,33 +158,26 @@
   </tr>
 </table><h2 align="left">💻 Tech Stack</h2>
 
+<h2 align="left">💻 Tech Stack</h2>
+
 <h3 align="left">Languages</h3>
 <p align="left">
-  <img src="https://techstack-generator.vercel.app/c-icon.svg" alt="C" width="65" height="65" />
-  <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="C++" width="65" height="65" />
-  <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="65" height="65" />
-  <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="65" height="65" />
-  <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="TypeScript" width="65" height="65" />
+  <img src="https://icon-marquee.giann.dev/v1/marquee?i=c,cpp,python,js,ts" alt="Languages" />
 </p>
 
 <h3 align="left">Frameworks & Backend</h3>
 <p align="left">
-  <img src="https://techstack-generator.vercel.app/nodejs-icon.svg" alt="Node.js" width="65" height="65" />
-  <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React Native" width="65" height="65" />
-  <img src="https://techstack-generator.vercel.app/django-icon.svg" alt="Django" width="65" height="65" />
-  <img src="https://techstack-generator.vercel.app/nginx-icon.svg" alt="Nginx" width="65" height="65" />
+  <img src="https://icon-marquee.giann.dev/v1/marquee?i=nodejs,react,django,nginx" alt="Frameworks" />
 </p>
 
 <h3 align="left">Databases & Cloud</h3>
 <p align="left">
-  <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="MySQL" width="65" height="65" />
-  <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="AWS" width="65" height="65" />
+  <img src="https://icon-marquee.giann.dev/v1/marquee?i=mysql,aws" alt="Databases and Cloud" />
 </p>
 
 <h3 align="left">Data Science & Tools</h3>
 <p align="left">
-  <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="65" height="65" />
-  <img src="https://techstack-generator.vercel.app/figma-icon.svg" alt="Figma" width="65" height="65" />
+  <img src="https://icon-marquee.giann.dev/v1/marquee?i=github,figma" alt="Tools" />
 </p>
 
 
