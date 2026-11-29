@@ -156,29 +156,36 @@
       <br>Anaconda
     </td>
   </tr>
-</table>
+</table><h2 align="left">💻 Tech Stack</h2>
 
-<h3 align="left">Design & Tools</h3>
-<table>
-  <tr>
-    <td align="center" width="100">
-      <img src="https://cdn.simpleicons.org/figma/F24E1E" width="48" height="48" alt="Figma" />
-      <br>Figma
-    </td>
-    <td align="center" width="100">
-      <img src="https://cdn.simpleicons.org/canva/00C4CC" width="48" height="48" alt="Canva" />
-      <br>Canva
-    </td>
-    <td align="center" width="100">
-      <img src="https://cdn.simpleicons.org/adobe/FF0000" width="48" height="48" alt="Adobe" />
-      <br>Adobe
-    </td>
-    <td align="center" width="100">
-      <img src="https://cdn.simpleicons.org/dribbble/EA4C89" width="48" height="48" alt="Dribbble" />
-      <br>Dribbble
-    </td>
-  </tr>
-</table>
+<h3 align="left">Languages</h3>
+<p align="left">
+  <img src="https://techstack-generator.vercel.app/c-icon.svg" alt="C" width="65" height="65" />
+  <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="C++" width="65" height="65" />
+  <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="65" height="65" />
+  <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="65" height="65" />
+  <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="TypeScript" width="65" height="65" />
+</p>
+
+<h3 align="left">Frameworks & Backend</h3>
+<p align="left">
+  <img src="https://techstack-generator.vercel.app/nodejs-icon.svg" alt="Node.js" width="65" height="65" />
+  <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React Native" width="65" height="65" />
+  <img src="https://techstack-generator.vercel.app/django-icon.svg" alt="Django" width="65" height="65" />
+  <img src="https://techstack-generator.vercel.app/nginx-icon.svg" alt="Nginx" width="65" height="65" />
+</p>
+
+<h3 align="left">Databases & Cloud</h3>
+<p align="left">
+  <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="MySQL" width="65" height="65" />
+  <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="AWS" width="65" height="65" />
+</p>
+
+<h3 align="left">Data Science & Tools</h3>
+<p align="left">
+  <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="65" height="65" />
+  <img src="https://techstack-generator.vercel.app/figma-icon.svg" alt="Figma" width="65" height="65" />
+</p>
 
 
 # 📊 GitHub Stats:
